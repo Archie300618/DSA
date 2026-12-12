@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Archie300618/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0016-3sum-closest](https://github.com/Archie300618/DSA/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/Archie300618/DSA/tree/master/0088-merge-sorted-array) |
+| [0234-palindrome-linked-list](https://github.com/Archie300618/DSA/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Archie300618/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Archie300618/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Archie300618/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Archie300618/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Archie300618/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Archie300618/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0234-palindrome-linked-list](https://github.com/Archie300618/DSA/tree/master/0234-palindrome-linked-list) |
 | [0856-score-of-parentheses](https://github.com/Archie300618/DSA/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Archie300618/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Archie300618/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Archie300618/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Archie300618/DSA/tree/master/0234-palindrome-linked-list) |
 ## Number Theory
 |  |
 | ------- |
@@ -409,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Archie300618/DSA/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/Archie300618/DSA/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Archie300618/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Archie300618/DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Archie300618/DSA/tree/master/0509-fibonacci-number) |
