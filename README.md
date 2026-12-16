@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Archie300618/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Archie300618/DSA/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Archie300618/DSA/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/Archie300618/DSA/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/Archie300618/DSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Archie300618/DSA/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/Archie300618/DSA/tree/master/0162-find-peak-element) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Archie300618/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0118-pascals-triangle](https://github.com/Archie300618/DSA/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Archie300618/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/Archie300618/DSA/tree/master/0509-fibonacci-number) |
 ## DP on Trees
