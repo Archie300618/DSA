@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Archie300618/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Archie300618/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Archie300618/DSA/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Archie300618/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Archie300618/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Archie300618/DSA/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/Archie300618/DSA/tree/master/0136-single-number) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Archie300618/DSA/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Archie300618/DSA/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Archie300618/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Archie300618/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Archie300618/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Archie300618/DSA/tree/master/0217-contains-duplicate) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Archie300618/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0016-3sum-closest](https://github.com/Archie300618/DSA/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Archie300618/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Archie300618/DSA/tree/master/0088-merge-sorted-array) |
 | [0234-palindrome-linked-list](https://github.com/Archie300618/DSA/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Archie300618/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -449,4 +452,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Archie300618/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Archie300618/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Archie300618/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
